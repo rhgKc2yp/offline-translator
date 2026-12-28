@@ -4,7 +4,8 @@ plugins {
 
 android {
   namespace = "dev.davidv.translator.systemstubs"
-  compileSdk = 36
+  compileSdk = 37
+  buildToolsVersion = "37.0.0"
   defaultConfig {
     minSdk = 23
   }
